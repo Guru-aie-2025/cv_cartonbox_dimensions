@@ -1,6 +1,8 @@
-SetUp - Mandate Conditions :-
+Hardware SetUp - Mandate Conditions :-
 
-Clean clear contrast background / floor. The colour should be contrast to the box's colour. The floor / background colour should be plain not checked.
+Clean clear contrast background / floor. The colour should be contrast to the box's colour. The floor / background colour should be plain without any design.
+
+The carton box and aruco marker print out must be placed in straight allignment not tilted.
 
 The camera should be perpendicular to the box and aruco marker.
 
@@ -12,5 +14,5 @@ If the box is very small, then zoom in and take the pic. The pic should not be t
 
 The aruco marker should be of high resolution.
 
-Aruco marker print out should be 5 cms dimension.
+In print out the Aruco marker should be 5 cms dimension.
 
