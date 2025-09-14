@@ -1,0 +1,16 @@
+SetUp - Mandate Conditions :-
+
+Clean clear contrast background / floor. The colour should be contrast to the box's colour. The floor / background colour should be plain not checked.
+
+The camera should be perpendicular to the box and aruco marker.
+
+The flash lighting should be perpendicular to the box.
+
+The aruco marker must be placed besides the carton box to be measured.
+
+If the box is very small, then zoom in and take the pic. The pic should not be too close or too far.
+
+The aruco marker should be of high resolution.
+
+Aruco marker print out should be 5 cms dimension.
+
